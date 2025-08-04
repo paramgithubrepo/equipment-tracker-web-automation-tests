@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+      "target": "ESNext",
+      "module": "CommonJS",
+      "moduleResolution": "node",
+      "esModuleInterop": true,
+      "resolveJsonModule": true,
+      "types": ["node"], 
+      "skipLibCheck": true,
+      "strict": true
+    },
+    "include": [
+      "playwright.config.ts",
+      "**/*.ts"
+    ]
+  }
+  

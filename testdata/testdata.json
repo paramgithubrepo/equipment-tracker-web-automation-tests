@@ -1,0 +1,30 @@
+{
+  "namePrefix": "Excavator QA",
+  "status": "Active",
+  "location": "Site A",
+  "updatedStatus": "Under Maintenance",
+  "invalid": {
+    "empty": "",
+    "whitespace": "   ",
+    "scriptInjection": "<script>alert('x')</script>"
+  },
+  "existingEquipment": {
+    "name": "Excavator CAT 320",
+    "id": 1,
+    "expectedHistory": [
+      {
+        "from": "Idle",
+        "to": "Active",
+        "changedBy": "Operator John",
+        "timestamp": "1/15/2024, 2:30:00 PM"
+      },
+      {
+        "from": "Under Maintenance",
+        "to": "Idle",
+        "changedBy": "Technician Mike",
+        "timestamp": "1/14/2024, 6:20:00 PM"
+      }
+    ]
+  }
+
+}
